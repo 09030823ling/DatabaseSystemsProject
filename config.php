@@ -56,10 +56,10 @@ if (!defined('SMTP_PORT')) {
     define('SMTP_PORT', 587);
 }
 if (!defined('SMTP_USER')) {
-    define('SMTP_USER', 'linlovelai1314520@gmail.com');
+    define('SMTP_USER', '填郵箱');//要記得修改!!!!'填郵箱'
 }
 if (!defined('SMTP_PASS')) {
-    define('SMTP_PASS', 'qjraudhpynotdvqo');
+    define('SMTP_PASS', '填密碼');//要記得修改!!!!'填密碼'
 }
 if (!defined('SMTP_FROM_NAME')) {
     define('SMTP_FROM_NAME', '團康遊戲推薦暨活動管理系統');
