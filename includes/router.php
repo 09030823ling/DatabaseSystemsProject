@@ -14,3 +14,4 @@ if (in_array($page, $participantPages, true) && !$isLogin) {
     $page = 'games';
     if ($toastMsg === "") $toastMsg = "請切換到參加者模式，才能使用報名與評分功能。";
 }
+?>

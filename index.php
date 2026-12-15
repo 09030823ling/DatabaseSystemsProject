@@ -11,3 +11,4 @@ require __DIR__ . '/views/partials/auth-modal.php';
 require __DIR__ . '/views/layout/footer.php';
 
 $conn->close();
+?>

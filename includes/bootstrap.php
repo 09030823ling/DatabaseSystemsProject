@@ -41,3 +41,4 @@ $activeAuthTab = in_array($_GET['auth'] ?? '', ['login', 'register'], true) ? $_
 $showModal = isset($_GET['auth']);
 $defaultRole = ($_GET['role'] ?? '') === 'organizer' ? 'organizer' : 'participant';
 
+?>
